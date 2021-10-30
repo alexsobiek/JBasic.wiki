@@ -1,7 +1,7 @@
 ## Purpose of the `MemoryBus` Object
 Because we are in a sense creating our own "architecture" within the JVM for programs such as a Basic Interpreter to run, we have to have some sort of global mutable memory. The `MemoryBus` serves as a way to store and address multiple `MemoryObject` objects so we can achieve this global memory with proper addressing. 
 
-## Creating and Adding `MemoryObject` objects to the Bus within a Program
+## Create & Add a `MemoryObject`
 The `MemoryObject` interface serves as a way for different objects extending `ROM` or `RAM` to be stored in the bus without needing to create multiple methods to support each type. The following code demonstrates creating and adding a `MemoryObject` to the `MemoryBus`.
 
 ```java
